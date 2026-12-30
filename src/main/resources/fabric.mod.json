@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "dashboard",
+  "version": "4.0.0+1.21.1-unofficial.1",
+  "name": "Dashboard (UNOFFICIAL)",
+  "description": "F3 switchers for time, weather and difficulty.",
+  "authors": [
+    "ThatGravyBoat"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Dashboard-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "dashboard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
