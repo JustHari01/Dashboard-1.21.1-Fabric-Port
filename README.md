@@ -10,4 +10,3 @@ Build with JDK 21 and Gradle 8.14.3 using `gradle build`. The remapped JAR is in
 
 An isolated 1.21.1 client test called the keyboard handler in a command-enabled singleplayer world, resized each menu and verified the resulting time, rain and difficulty. Physical input and multiplayer were not tested.
 
-AI tools assisted with porting, testing and documentation.
